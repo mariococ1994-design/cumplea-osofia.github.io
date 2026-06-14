@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    font-family: 'Great Vibes', cursive;
+
+    background-image: url("princesa-sofia.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    text-align: center;
+}
+
+.invitacion {
+    width: 420px;
+    padding: 35px;
+
+    background-color: rgba(255, 255, 255, 0.92);
+
+    border-radius: 30px;
+
+    border: 4px solid #8E44AD;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.princesa {
+    width: 180px;
+    margin: 10px auto;
+    display: block;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #8E44AD;
+
+    margin: 10px 0;
+}
+
+h2 {
+    color: #8E44AD;
+}
+
+h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 35px;
+    color: #8E44AD;
+}
+
+.descripcion,
+.datos p {
+    font-size: 30px;
+    color: #8E44AD;
+    line-height: 1.8;
+}
+
+strong {
+    color: #8E44AD;
+}
+
+.mensaje {
+    font-family: 'Great Vibes', cursive;
+    font-size: 30px;
+    color: #8E44AD;
+}
+
+button {
+    background: linear-gradient(#ff69b4, #d63384);
+
+    color:  purple;
+
+    border: none;
+
+    padding: 15px 30px;
+
+    border-radius: 30px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+
+    .invitacion {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .princesa {
+        width: 140px;
+    }
+
+    h1 {
+        font-size: 45px;
+    }
+}
